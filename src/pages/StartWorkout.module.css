@@ -1,0 +1,50 @@
+.wrap {
+  max-width: 560px;
+}
+
+.wrap h1 {
+  margin-bottom: 0.35rem;
+}
+
+.sub {
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+
+.error {
+  color: var(--danger);
+  margin-bottom: 1rem;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  margin-bottom: 0.75rem;
+}
+
+.item:hover {
+  border-color: #333;
+}
+
+.name {
+  font-weight: 700;
+  font-size: 1.05rem;
+  display: block;
+}
+
+.meta {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}

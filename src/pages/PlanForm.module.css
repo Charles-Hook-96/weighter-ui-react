@@ -1,0 +1,72 @@
+.wrap {
+  max-width: 640px;
+}
+
+.wrap h1 {
+  margin-bottom: 1rem;
+}
+
+.error {
+  color: var(--danger);
+  margin-bottom: 1rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.field {
+  margin-bottom: 0.25rem;
+}
+
+.exercisesHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.5rem;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.exercisesHead h2 {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.exerciseCard {
+  padding: 1rem;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.exRow {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.exRow .input:first-child {
+  flex: 1;
+  min-width: 160px;
+}
+
+.inputGroup {
+  flex: 0 0 auto;
+}
+
+.inputGroup .label {
+  margin-bottom: 0.25rem;
+}
+
+.actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
